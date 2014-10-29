@@ -1,4 +1,6 @@
-[Travis](https://travis-ci.org/calblueprint/revolv/)
+### Travis
+1. [Our Travis Page](https://travis-ci.org/calblueprint/revolv/)
+2. [Environment settings in travis (aka secret keys)](http://docs.travis-ci.com/user/environment-variables/)
 
 [Fixtures for Django Testing](http://ericholscher.com/blog/2008/nov/5/introduction-pythondjango-testing-fixtures/)
 
