@@ -25,6 +25,7 @@ There are several environment variables that need to be set for the apps to work
 When we push the app to heroku, a bunch of stuff happens (a lot of which is important if you're working on stuff which will mess with the deploy process). We use [heroku multibuildpacks](https://github.com/ddollar/heroku-buildpack-multi), which allows us to use the node buildpack (to `npm install bower` and download [bower](http://bower.io/) assets) and the python buildpack (to actually run our python app) at the same time. Buildpacks can be found in the `.buildpacks` file in the directory root.
 
 Steps that happen when a push is triggered:
+
 1. Heroku sees that we have multiple buildpacks, executes them in order.
 2. Heroku runs the node buildpack first, which installs node and npm, then installs dependencies from `package.json`. This installs bower.
 3. `bower install` runs, which copies a bunch of static files into the project's directories (we do this in the deploy process to avoid committing all those files to git).
